@@ -20,6 +20,6 @@
 
   <ItemGroup>
     <!-- Version corrigée imposée pour supprimer une dépendance vulnérable détectée par NuGet. -->
-    <PackageReference Include="MessagePack" Version="2.5.303" />
+    <PackageReference Include="MessagePack" Version="2.5.307" />
   </ItemGroup>
 </Project>
